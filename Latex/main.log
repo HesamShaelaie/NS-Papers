@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 22.1) (preloaded format=pdflatex 2024.9.25)  30 SEP 2025 08:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 22.1) (preloaded format=pdflatex 2024.9.25)  30 SEP 2025 10:09
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -73,27 +73,39 @@ Overfull \hbox (217.77225pt too wide) in paragraph at lines 10--32
  []
 
 
+Overfull \hbox (6.83392pt too wide) in paragraph at lines 53--54
+[]\OT1/cmr/m/n/10 Strong branch-ing (test can-di-date vari-ables and choose the most promis-
+ []
+
+
 
 [1
 
-{/Users/hesamshaelaie/Library/Application Support/MiKTeX/texmfs/data/fonts/map/pdftex/pdftex.map}] (main.aux)
+{/Users/hesamshaelaie/Library/Application Support/MiKTeX/texmfs/data/fonts/map/pdftex/pdftex.map}]
+Overfull \hbox (7.0273pt too wide) in paragraph at lines 71--72
+[]\OT1/cmr/m/n/10 RINS (Re-lax-ation In-duced Neigh-bor-hood Search): Lo-cal search around
+ []
+
+
+
+[2] (main.aux)
  ***********
 LaTeX2e <2024-06-01> patch level 2
 L3 programming layer <2024-08-30>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 512 strings out of 473899
- 10023 string characters out of 5723627
- 395942 words of memory out of 5000000
- 23458 multiletter control sequences out of 15000+600000
- 558377 words of font info for 37 fonts, out of 8000000 for 9000
+ 517 strings out of 473899
+ 10117 string characters out of 5723627
+ 401942 words of memory out of 5000000
+ 23462 multiletter control sequences out of 15000+600000
+ 558712 words of font info for 38 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  35i,10n,50p,268b,267s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</Library/Application Support/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmbx10.pfb></Library/Application Support/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmr10.pfb>
-Output written on main.pdf (1 page, 36581 bytes).
+ </Users/hesamshaelaie/Library/Application Support/MiKTeX/texmfs/data/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1000.pk></Library/Application Support/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmbx10.pfb></Library/Application Support/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmr10.pfb>
+Output written on main.pdf (2 pages, 45002 bytes).
 PDF statistics:
- 16 PDF objects out of 1000 (max. 8388607)
+ 24 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 

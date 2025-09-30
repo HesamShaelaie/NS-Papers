@@ -34,4 +34,62 @@ Resource Allocation \& Maintenance & 4 &
 \end{table}
 
 
+
+\begin{itemize}
+    \item Primal / Feasibility Heuristics
+    \begin{itemize}
+        \item Greedy heuristics (constructive methods based on cost/reduced cost)
+    \item Local search / improvement heuristics (2-opt, k-opt, neighborhood search)
+    \item Relaxation rounding (round fractional solutions from LP-relaxation)
+    \item Feasibility pump (rounding + projection cycle)
+    \item Diving heuristics (simulate branching by fixing fractional variables and re-optimizing)
+    \item RINS (Relaxation Induced Neighborhood Search) (explore a neighborhood around relaxation + incumbent)
+    \item Large Neighborhood Search (LNS)
+    \end{itemize}
+    \item Node / Branching Heuristics
+    \begin{itemize}
+        \item Best-bound selection (choose node with best LP bound)
+        \item Depth-first / breadth-first exploration (search order heuristics)
+        \item Strong branching (test candidate variables and choose the most promising)
+        \item Pseudo-cost branching (use historical branching performance to estimate impact)
+        \item Reliability branching (hybrid of strong branching and pseudo-costs)
+        \item Inference branching (choose variable leading to stronger logical deductions)
+    \end{itemize}
+    \item Cut Selection Heuristics
+    \begin{itemize}
+        \item 
+    \end{itemize}
+\end{itemize}
+
+\begin{itemize}
+    \item \textbf{Primal / Feasibility Heuristics}
+    \begin{itemize}
+        \item Greedy: Construct solution quickly based on cost or reduced cost.
+        \item Rounding: Round fractional solutions from LP relaxation.
+        \item Feasibility Pump: Alternate between rounding and projection to find feasible solutions.
+        \item Diving: Simulate branching by fixing fractional variables and re-optimizing.
+        \item RINS (Relaxation Induced Neighborhood Search): Local search around relaxation and incumbent.
+        \item LNS (Large Neighborhood Search): Destroy and repair parts of the solution.
+    \end{itemize}
+    \item \textbf{Branching Heuristics}
+    \begin{itemize}
+        \item Best-bound: Pick node with best LP bound.
+        \item DFS/BFS: Depth-first or breadth-first search order.
+        \item Strong Branching: Test candidate variables before branching.
+        \item Pseudo-cost: Use historical branching effects to estimate impact.
+        \item Reliability: Blend strong branching and pseudo-costs.
+        \item Inference: Choose variable that maximizes logical deductions.
+    \end{itemize}
+    \item \textbf{Cut Selection Heuristics}
+    \begin{itemize}
+        \item Effectiveness: Select cuts that improve the bound.
+        \item Efficacy: Prefer cuts with large violation.
+        \item Diversity: Avoid redundant cuts.
+        \item Activity-based: Keep cuts that remain active.
+        \item Pool Management: Pick a limited number of best cuts.
+        \item Hybrid Scoring: Combine multiple selection rules.
+    \end{itemize}
+\end{itemize}
+
+
 \end{document}
