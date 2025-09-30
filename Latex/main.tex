@@ -1,0 +1,37 @@
+\documentclass{article}
+\usepackage{booktabs}
+
+\begin{document}
+
+\begin{table}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.2} % row spacing
+\setlength{\tabcolsep}{6pt}       % column spacing
+\begin{tabular}{@{} l c p{10cm} @{}}
+\toprule
+\textbf{Category} & \textbf{\# Papers} & \textbf{Paper IDs} \\
+\midrule
+Scheduling \& Rescheduling & 25 & 
+3, 6, 7, 8, 9, 10, 11, 16, 17, 19, 22, 23, 24, 27, 28, 29, 30, 32, 33, 36, 42, 43, 44, 45, 46 \\
+Routing / Station / Shunting & 7 & 
+5, 6, 23, 26, 27, 47, 48 \\
+Energy \& Trajectory Optimization & 8 & 
+1, 17, 20, 25, 31, 37, 38, 41 \\
+Freight \& Heavy-Haul & 4 & 
+11, 14, 34, 39 \\
+Pricing \& Passenger Flow / Demand & 4 & 
+4, 13, 21, 28 \\
+Locomotive Planning (ADP, Norfolk Southern) & 3 & 
+49, 50, 51 \\
+Safety, Robustness \& Simulation & 3 & 
+40, 42, 44 \\
+Resource Allocation \& Maintenance & 4 & 
+31, 35, 38, 47 \\
+\bottomrule
+\end{tabular}
+\caption{Categorization of 51 Railway RL Papers by Subject Area with Explicit Paper IDs}
+\label{tab:rl_papers_categories_full}
+\end{table}
+
+
+\end{document}
